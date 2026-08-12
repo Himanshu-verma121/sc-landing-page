@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapClass | AI Powered Attendance System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css')}}">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo.png')}}">
+    
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{url_for('static', filename='img/logo.png')}}"  alt="SnapClass Logo">
+            <div class="logo-text">SnapClass</div>
+        </div>  
+        
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#features">Features</a>
+            <a href="#journey">Journey</a>
+            <a href="#tech">Tech Stack</a>
+        </div>
+
+        <div class="nav-cta">
+            <a href="https://snapclass.streamlit.app" class="btn-pill">
+               Start AI Attendance
+               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 512 512" fill="#5865F2" >
+                            <path d="M294.1 256L167 129c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.3 34 0L345 239c9.1 9.1 9.3 23.7.7 33.1L201.1 417c-4.7 4.7-10.9 7-17 7s-12.3-2.3-17-7c-9.4-9.4-9.4-24.6 0-33.9l127-127.1z"/>
+                </svg>
+            </a>
+        </div>
+
+    </nav>
+
+
+    <header class="hero">
+                <div class="badge">
+                    Welcome to SnapClass
+                </div>
+
+                <h1>AI Powered<br>Attendance <span>System</span></h1>
+
+                <p>Revolutionizing the classroom with next-gen computer vision and voice biometrics. Trusted by educators for speed, accuracy and security.</p>
+
+                <div class="hero-actions">
+                    <a class="btn-cta" href="https://snapclass.streamlit.app/">
+                        Start AI Attendance
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 512 512" fill="#5865F2" >
+                            <path d="M294.1 256L167 129c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.3 34 0L345 239c9.1 9.1 9.3 23.7.7 33.1L201.1 417c-4.7 4.7-10.9 7-17 7s-12.3-2.3-17-7c-9.4-9.4-9.4-24.6 0-33.9l127-127.1z"/>
+                        </svg>
+                    </a>
+                    <a href="journey" class="link-action">Explore Journey</a>
+                </div>
+
+                <div class="floating-card card-left">
+                    <div class="card-img">
+                        <img src="{{url_for('static', filename='img/demo/teacher_attendance_dashboard.png')}}" alt="landing img 1">
+                    </div>
+                </div>
+
+                <div class="floating-card card-right">
+                    <div class="card-img">
+                        <img src="{{url_for('static', filename='img/demo/snapclass_home_portal.png') }}" alt="landing img 2">
+                    </div>
+                </div>
+    </header>
+
+    <section class="purple-section">
+        <h2>Ready to upgrade your classroom?</h2>
+        <p>Join thousands of educators who have simplified their day with SnapClass. The smartest AI powered attendance system is just one click away. </p>
+
+        <a href="" class="btn-white">Start AI Attendance Now</a>
+
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="{{url_for('static', filename='img/logo.png')}}" style="height:32px" alt="SnapClass Logo">
+                    <div class="logo-text">SnapClass</div>
+                </div>
+
+                <p>
+                    Revolutionizing the classroom with next-gen computer vision and voice biometrics. Trusted by educators for speed, accuracy and security.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h4>Products</h4>
+                <ul>
+                    <li>
+                        <a href="#features">AI Attendance</a>
+                    </li>
+                    <li>
+                        <a href="#features">Smart Roster</a>
+                    </li>
+                    <li>
+                        <a href="#tech">Tech Stack</a>
+                    </li>
+                    <li>
+                        <a href="#student-journey">Student Portal</a>
+                    </li>
+                </ul>
+
+            </div>
+
+             <div class="footer-links">
+
+                <h4>Experience</h4>
+                <ul>
+                    <li>
+                        <a href="#journey">Teacher Journey</a>
+                    </li>
+                    <li>
+                        <a href="#student-journey">Smart Roster</a>
+                    </li>
+                    <li>
+                        <a href="#features">Voice ID Roll-call</a>
+                    </li>
+                    <li>
+                        <a href="#features">Face ID Scan</a>
+                    </li>
+                </ul>
+
+            </div>
+
+             <div class="footer-links">
+
+                <h4>Company</h4>
+                <ul>
+                    <li>
+                        <a href="#">About us</a>
+                    </li>
+                    <li>
+                        <a href="#features">How it works</a>
+                    </li>
+                    <li>
+                        <a href="#tech">Privacy Policy</a>
+                    </li>
+                    <li>
+                        <a href="#student-journey">Terms of use</a>
+                    </li>
+                </ul>
+
+            </div> 
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 SnapClass. All Rights Reserved. ✦ AI-Powered Attendance System.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
