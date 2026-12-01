@@ -22,8 +22,12 @@ The landing page and the attendance system are maintained in separate repositori
 
 - **Landing page:** [sc-landing-page](https://github.com/Himanshu-verma121/sc-landing-page)
 - **Attendance application:** [snapclass-main](https://github.com/Himanshu-verma121/snapclass-main)
-- **Live landing page:** [sc-landing-page-seven-lilac.vercel.app](https://sc-landing-page-seven-lilac.vercel.app/)
-- **Live attendance app:** [snapclass-main-sc-hv.streamlit.app](https://snapclass-main-sc-hv.streamlit.app/)
+
+
+## Live Demos
+
+- **Product Landing Page:** [Visit SnapClass Website](https://sc-landing-page-seven-lilac.vercel.app/)
+- **Attendance Application:** [Open SnapClass](https://snapclass-main-sc-hv.streamlit.app/)
 
 ## Page Highlights
 
